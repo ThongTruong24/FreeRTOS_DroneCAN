@@ -1,0 +1,13 @@
+../Application/app_can_debug/app_can_debug.c:61:6:app_can_debug_init	24	static,ignoring_inline_asm
+../Application/app_can_debug/app_can_debug.c:96:6:app_can_debug_task_entry	40	static
+../Application/app_can_debug/app_can_debug.c:111:12:app_can_debug_send_tx	48	static,ignoring_inline_asm
+../Application/app_can_debug/app_can_debug.c:136:13:app_can_debug_handle_tx_frame	24	static
+../Application/app_can_debug/app_can_debug.c:180:6:app_can_debug_rx_byte_from_isr	48	static
+../Application/app_can_debug/app_can_debug.c:207:6:app_can_debug_tx_complete_from_isr	40	static
+../Application/app_can_debug/app_can_debug.c:221:6:app_can_debug_tx_abort_from_isr	40	static
+../Application/app_can_debug/app_can_debug.c:238:6:app_can_debug_error_from_isr	40	static
+../Application/app_can_debug/app_can_debug.c:255:13:app_can_debug_handle_event	16	static
+../Application/app_can_debug/app_can_debug.c:307:13:app_can_debug_post_status	40	static
+../Application/app_can_debug/app_can_debug.c:320:13:app_can_debug_post_rx_frame	40	static
+../Application/app_can_debug/app_can_debug.c:336:16:app_can_debug_error_is_reportable	16	static
+../Application/app_can_debug/app_can_debug.c:341:13:app_can_debug_send_event_from_isr	24	static,ignoring_inline_asm

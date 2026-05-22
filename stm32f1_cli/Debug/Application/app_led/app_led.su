@@ -1,0 +1,12 @@
+../Application/app_led/app_led.c:34:6:app_led_init	16	static,ignoring_inline_asm
+../Application/app_led/app_led.c:52:6:app_led_on	16	static
+../Application/app_led/app_led.c:57:6:app_led_off	16	static
+../Application/app_led/app_led.c:62:6:app_led_toggle	16	static
+../Application/app_led/app_led.c:67:6:app_led_get_status	16	static
+../Application/app_led/app_led.c:82:12:app_led_send_control	40	static,ignoring_inline_asm
+../Application/app_led/app_led.c:96:6:app_led_task_entry	32	static
+../Application/app_led/app_led.c:117:17:app_led_ticks_to_ms	40	static
+../Application/app_led/app_led.c:122:17:hz_to_toggle_period_ms	24	static
+../Application/app_led/app_led.c:146:13:app_led_apply_control	16	static
+../Application/app_led/app_led.c:198:13:app_led_handle_tick	16	static
+../Application/app_led/app_led.c:226:13:app_led_stop_blink	4	static

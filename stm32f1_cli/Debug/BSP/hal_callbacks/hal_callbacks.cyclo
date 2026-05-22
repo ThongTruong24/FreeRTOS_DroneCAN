@@ -1,0 +1,14 @@
+../BSP/hal_callbacks/hal_callbacks.c:23:6:hal_callbacks_init	3
+../BSP/hal_callbacks/hal_callbacks.c:40:6:HAL_UART_RxCpltCallback	6
+../BSP/hal_callbacks/hal_callbacks.c:76:6:HAL_UART_ErrorCallback	3
+../BSP/hal_callbacks/hal_callbacks.c:95:17:hal_callbacks_uart_rx_byte_buffer	4
+../BSP/hal_callbacks/hal_callbacks.c:108:6:HAL_CAN_TxMailbox0CompleteCallback	1
+../BSP/hal_callbacks/hal_callbacks.c:113:6:HAL_CAN_TxMailbox1CompleteCallback	1
+../BSP/hal_callbacks/hal_callbacks.c:118:6:HAL_CAN_TxMailbox2CompleteCallback	1
+../BSP/hal_callbacks/hal_callbacks.c:123:6:HAL_CAN_TxMailbox0AbortCallback	1
+../BSP/hal_callbacks/hal_callbacks.c:128:6:HAL_CAN_TxMailbox1AbortCallback	1
+../BSP/hal_callbacks/hal_callbacks.c:133:6:HAL_CAN_TxMailbox2AbortCallback	1
+../BSP/hal_callbacks/hal_callbacks.c:138:6:HAL_CAN_RxFifo0MsgPendingCallback	3
+../BSP/hal_callbacks/hal_callbacks.c:156:6:HAL_CAN_RxFifo0FullCallback	1
+../BSP/hal_callbacks/hal_callbacks.c:161:6:HAL_CAN_ErrorCallback	1
+../BSP/hal_callbacks/hal_callbacks.c:166:16:hal_callbacks_can_debug_instance	3

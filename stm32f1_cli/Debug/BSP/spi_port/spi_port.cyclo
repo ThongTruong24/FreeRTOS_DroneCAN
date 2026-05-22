@@ -1,0 +1,9 @@
+../BSP/spi_port/spi_port.c:13:9:spi_port_is_enabled	1
+../BSP/spi_port/spi_port.c:33:9:spi_port_write	1
+../BSP/spi_port/spi_port.c:56:9:spi_port_read	1
+../BSP/spi_port/spi_port.c:79:9:spi_port_transfer	1
+../BSP/spi_port/spi_port.c:104:9:spi_port_is_slave	1
+../BSP/spi_port/spi_port.c:116:9:spi_port_start_slave_transfer_it	1
+../BSP/spi_port/spi_port.c:136:9:spi_port_abort_it	1
+../BSP/spi_port/spi_port.c:155:9:spi_port_init	1
+../BSP/spi_port/spi_port.c:167:9:spi_port_deinit	1

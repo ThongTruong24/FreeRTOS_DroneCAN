@@ -1,0 +1,2 @@
+../BSP/gpio_port/gpio_port.c:3:6:gpio_port_write	16	static
+../BSP/gpio_port/gpio_port.c:13:6:gpio_port_toggle	16	static
